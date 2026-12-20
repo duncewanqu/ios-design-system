@@ -1,0 +1,38 @@
+<!-- iOS 分组列表组件示例：大标题 + 分组卡片 + 列表行 + 分段控件 -->
+<view class="ios-page">
+  <view class="ios-large-title">班级请假</view>
+  <view class="ios-subtitle">12月20日 · 星期日</view>
+
+  <view class="ios-segmented" style="margin-top:40rpx">
+    <view class="seg active">全部</view>
+    <view class="seg">请假中</view>
+    <view class="seg">待确认</view>
+  </view>
+
+  <view class="ios-group">
+    <view class="ios-group-title">当前请假</view>
+    <view class="ios-card">
+      <view class="ios-row" hover-class="ios-row-hover">
+        <text>刘欣怡</text>
+        <text class="value">返校未定</text>
+        <text class="chevron">›</text>
+      </view>
+      <view class="ios-row" hover-class="ios-row-hover">
+        <text>石凤雅</text>
+        <text class="value" style="color:var(--ios-green)">已回来</text>
+        <text class="chevron">›</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="ios-group">
+    <view class="ios-card">
+      <view class="ios-row">
+        <text>本月累计</text>
+        <text class="value">17 次 · 38 天</text>
+      </view>
+    </view>
+  </view>
+
+  <button class="ios-btn" style="margin-top:56rpx">登记请假</button>
+</view>

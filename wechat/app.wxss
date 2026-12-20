@@ -1,0 +1,38 @@
+/* iOS Design System — 微信小程序全局样式 (2026-12-20)
+   用法：并入 app.wxss。750rpx 设计稿，1px = 2rpx。
+   深色模式：小程序需在 app.json 开启 "darkmode": true，
+   并用 @media (prefers-color-scheme: dark) 切换变量（见文件末尾）。 */
+page {
+  --ios-bg: #f2f2f7; --ios-card: #ffffff; --ios-text: #000000;
+  --ios-secondary: rgba(60,60,67,.6); --ios-tertiary: rgba(60,60,67,.3);
+  --ios-separator: rgba(60,60,67,.12); --ios-fill: rgba(118,118,128,.12);
+  --ios-blue: #007aff; --ios-green: #34c759; --ios-orange: #ff9500; --ios-red: #ff3b30;
+  background: var(--ios-bg); color: var(--ios-text);
+  font-family: -apple-system, "PingFang SC", sans-serif;
+}
+.ios-page { padding: 32rpx 32rpx 80rpx; }
+.ios-large-title { font-size: 68rpx; font-weight: 700; line-height: 82rpx; letter-spacing: -1rpx; }
+.ios-subtitle { color: var(--ios-secondary); font-size: 30rpx; margin-top: 8rpx; }
+.ios-group { margin-top: 56rpx; }
+.ios-group-title { font-size: 26rpx; color: var(--ios-secondary); margin: 0 32rpx 16rpx; }
+.ios-card { background: var(--ios-card); border-radius: 40rpx; overflow: hidden; }
+.ios-row { display: flex; align-items: center; min-height: 88rpx; padding: 20rpx 32rpx; position: relative; font-size: 34rpx; }
+.ios-row + .ios-row::before { content: ""; position: absolute; top: 0; left: 32rpx; right: 0; height: 1rpx; background: var(--ios-separator); }
+.ios-row .value { margin-left: auto; color: var(--ios-secondary); }
+.ios-row .chevron { color: var(--ios-tertiary); margin-left: 12rpx; }
+.ios-row-hover { opacity: .6; }
+.ios-segmented { display: flex; background: var(--ios-fill); border-radius: 18rpx; padding: 4rpx; }
+.ios-segmented .seg { flex: 1; text-align: center; font-size: 26rpx; font-weight: 500; padding: 12rpx 0; border-radius: 14rpx; }
+.ios-segmented .seg.active { background: var(--ios-card); font-weight: 600; box-shadow: 0 4rpx 16rpx rgba(0,0,0,.08); }
+.ios-btn { height: 100rpx; line-height: 100rpx; border-radius: 28rpx; background: var(--ios-blue); color: #fff; font-size: 34rpx; font-weight: 600; }
+.ios-btn::after { border: none; }
+.ios-btn.secondary { background: var(--ios-fill); color: var(--ios-blue); }
+.ios-badge { min-width: 36rpx; height: 36rpx; padding: 0 10rpx; border-radius: 999rpx; background: var(--ios-red); color: #fff; font-size: 22rpx; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; }
+@media (prefers-color-scheme: dark) {
+  page {
+    --ios-bg: #000000; --ios-card: #1c1c1e; --ios-text: #ffffff;
+    --ios-secondary: rgba(235,235,245,.6); --ios-tertiary: rgba(235,235,245,.3);
+    --ios-separator: rgba(84,84,88,.36); --ios-fill: rgba(118,118,128,.24);
+    --ios-blue: #0a84ff; --ios-green: #30d158; --ios-orange: #ff9f0a; --ios-red: #ff453a;
+  }
+}
