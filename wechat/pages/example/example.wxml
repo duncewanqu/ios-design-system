@@ -1,4 +1,4 @@
-<!-- iOS 7 扁平化示例：渐变底 + 毛玻璃卡 + 细体大数字 + 分组列表，每卡一件事 -->
+<!-- iOS 7 扁平化示例：渐变底 + 毛玻璃卡 + Helvetica Neue UltraLight 细体大数字（小程序以 font-weight:200 近似，见 app.wxss 的 .ios-display-number）+ 分组列表，每卡一件事 -->
 <view class="ios-page">
   <view class="ios-large-title">用量与账单</view>
   <view class="ios-subtitle">12月24日 · 星期四</view>

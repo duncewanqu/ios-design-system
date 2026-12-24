@@ -10,6 +10,8 @@
   --ios-blur: blur(20px) saturate(160%);
   --ios-radius-card: 28px; --ios-radius-inner: 16px; --ios-radius-control: 14px;
   --ios-font: -apple-system, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif;
+  /* 数字字体：iOS 7 标志性细体 Helvetica Neue UltraLight/Thin，仅作用于数字，中文回退苹方 */
+  --ios-font-number: "Helvetica Neue", "HelveticaNeue-UltraLight", -apple-system, "PingFang SC", sans-serif;
   --ios-ease: cubic-bezier(.32,.72,0,1);
 }
 @media (prefers-color-scheme: dark) {
@@ -28,12 +30,12 @@ body { margin:0; background:var(--ios-gradient); background-attachment:fixed; co
 .ios-subtitle { color:var(--ios-secondary); font-size:15px; margin:0 0 20px; }
 .ios-card { background:var(--ios-card); backdrop-filter:var(--ios-blur); -webkit-backdrop-filter:var(--ios-blur); border-radius:var(--ios-radius-card); padding:20px; margin-bottom:18px; }
 .ios-card-title { font-size:17px; font-weight:600; margin:0 0 12px; }
-.ios-display-number { font-size:56px; font-weight:200; line-height:1.05; font-variant-numeric:tabular-nums; }
+.ios-display-number { font-family:var(--ios-font-number); font-size:56px; font-weight:200; letter-spacing:-.02em; line-height:1.05; font-variant-numeric:tabular-nums; }
 .ios-card-note { color:var(--ios-secondary); font-size:13px; margin-top:8px; }
 .ios-list { padding:6px 0; }
 .ios-row { display:flex; align-items:center; gap:12px; min-height:44px; padding:10px 20px; position:relative; font-size:17px; }
 .ios-row + .ios-row::before { content:""; position:absolute; top:0; left:20px; right:0; height:.5px; background:var(--ios-separator); }
-.ios-row .value { margin-left:auto; color:var(--ios-secondary); font-variant-numeric:tabular-nums; }
+.ios-row .value { margin-left:auto; color:var(--ios-secondary); font-family:var(--ios-font-number); font-weight:300; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
 .ios-row .chevron { color:var(--ios-tertiary); }
 .ios-dot { width:10px; height:10px; border-radius:3px; flex:none; }
 .ios-bar { position:sticky; top:0; z-index:10; background:var(--ios-card); backdrop-filter:var(--ios-blur); -webkit-backdrop-filter:var(--ios-blur); padding:8px 16px; }
@@ -45,4 +47,4 @@ body { margin:0; background:var(--ios-gradient); background-attachment:fixed; co
 .ios-btn.secondary { background:var(--ios-fill); color:var(--ios-blue); }
 .ios-badge { min-width:18px; height:18px; padding:0 5px; border-radius:999px; background:var(--ios-red); color:#fff; font-size:11px; font-weight:600; display:inline-flex; align-items:center; justify-content:center; }
 .ios-stack { display:flex; height:10px; border-radius:999px; overflow:hidden; }
-.ios-num { font-variant-numeric:tabular-nums; }
+.ios-num { font-family:var(--ios-font-number); font-weight:300; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }

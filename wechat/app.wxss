@@ -1,6 +1,8 @@
 /* iOS Design System — iOS 7 扁平化 微信小程序全局样式 (2026-12-24)
    用法：并入 app.wxss。750rpx 设计稿，1px = 2rpx。
    小程序 backdrop-filter 支持有限，毛玻璃用半透明白底近似。
+   数字字体：iOS 7 标志性细体 Helvetica Neue UltraLight/Thin；小程序无法指定 UltraLight
+   字面，用 font-weight:200（大数字）/ 300（次级）近似，letter-spacing 按 -0.02em 换算 rpx。
    深色模式：小程序需在 app.json 开启 "darkmode": true。 */
 page {
   --ios-card: rgba(255,255,255,.55); --ios-card-strong: rgba(255,255,255,.8);
@@ -17,12 +19,13 @@ page {
 .ios-subtitle { color: var(--ios-secondary); font-size: 30rpx; margin-top: 8rpx; }
 .ios-card { background: var(--ios-card); border-radius: 56rpx; padding: 40rpx; margin-top: 36rpx; }
 .ios-card-title { font-size: 34rpx; font-weight: 600; }
-.ios-display-number { font-size: 112rpx; font-weight: 200; line-height: 1.05; }
+.ios-display-number { font-family: "Helvetica Neue", -apple-system, "PingFang SC", sans-serif; font-size: 112rpx; font-weight: 200; letter-spacing: -2rpx; line-height: 1.05; }
+.ios-num { font-family: "Helvetica Neue", -apple-system, "PingFang SC", sans-serif; font-weight: 300; letter-spacing: -1rpx; }
 .ios-card-note { color: var(--ios-secondary); font-size: 26rpx; margin-top: 16rpx; }
 .ios-list { padding: 12rpx 0; }
 .ios-row { display: flex; align-items: center; min-height: 88rpx; padding: 20rpx 40rpx; position: relative; font-size: 34rpx; }
 .ios-row + .ios-row::before { content: ""; position: absolute; top: 0; left: 40rpx; right: 0; height: 1rpx; background: var(--ios-separator); }
-.ios-row .value { margin-left: auto; color: var(--ios-secondary); }
+.ios-row .value { margin-left: auto; color: var(--ios-secondary); font-family: "Helvetica Neue", -apple-system, "PingFang SC", sans-serif; font-weight: 300; letter-spacing: -1rpx; }
 .ios-row .chevron { color: var(--ios-tertiary); margin-left: 12rpx; }
 .ios-row-hover { opacity: .6; }
 .ios-dot { width: 20rpx; height: 20rpx; border-radius: 6rpx; margin-right: 20rpx; }

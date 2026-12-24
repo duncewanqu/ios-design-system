@@ -54,9 +54,18 @@
 
 - 字体栈：`-apple-system, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif`（小程序直接用系统默认，不要引入网络字体）。
 - 大标题 34px / 300 / 行高 41，页面顶部，左对齐。
-- 超大数字 48–64px / 200（剩余百分比、倒计时天数、金额主数）。
+- 超大数字 48–64px / 200（剩余百分比、倒计时天数、金额主数），字体见下方数字字体规范。
 - 标题2 22px/300，标题3 20px/400，正文 17px/400，次要 15px，脚注 13px，说明 12px；卡片标题 17px/600 是少数加粗处。
-- 数字用等宽特性：`font-variant-numeric: tabular-nums`（金额、倒计时、时间）。
+
+### 数字字体（iOS 7 标志性细体）
+
+- 数字（及与数字同排的拉丁字符、百分号、单位符号）统一用 **Helvetica Neue UltraLight / Thin**——iOS 7 的标志性细体数字，不用 SF / 系统默认数字字面。
+- 字体栈：`"Helvetica Neue", "HelveticaNeue-UltraLight", -apple-system, "PingFang SC", sans-serif`（Web 端数字类 `.ios-display-number` / `.ios-num` 已内置，变量 `--ios-font-number`）。
+- 大数字（超大数字、金额主数、倒计时天数）`font-weight: 200`；次级数字（列表右侧值、次要数据、图例数值）`font-weight: 300`。
+- 字距收紧：`letter-spacing: -0.02em`，大数字尤其明显，避免细体显得松散。
+- 中文正文与标题不变：仍走 `-apple-system, "PingFang SC"` 系统栈，数字字体只作用于数字本身，中文回退到苹方。
+- 等宽特性保留：`font-variant-numeric: tabular-nums`（金额、倒计时、时间等需对齐跳动的场景）。
+- 微信小程序无法指定 UltraLight 字面：数字类用 `font-weight: 200`（大数字）/ `300`（次级）近似 UltraLight/Thin，字距按 rpx 近似 `-0.02em`。
 
 ## 圆角与间距
 
