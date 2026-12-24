@@ -1,38 +1,46 @@
-<!-- iOS 分组列表组件示例：大标题 + 分组卡片 + 列表行 + 分段控件 -->
+<!-- iOS 7 扁平化示例：渐变底 + 毛玻璃卡 + 细体大数字 + 分组列表，每卡一件事 -->
 <view class="ios-page">
-  <view class="ios-large-title">班级请假</view>
-  <view class="ios-subtitle">12月20日 · 星期日</view>
+  <view class="ios-large-title">用量与账单</view>
+  <view class="ios-subtitle">12月24日 · 星期四</view>
 
-  <view class="ios-segmented" style="margin-top:40rpx">
+  <view class="ios-card">
+    <view class="ios-card-title">本周剩余用量</view>
+    <view class="ios-display-number">82%</view>
+    <view class="ios-card-note">免费额度 · 12月25日 16:20 重置 · 已用 18%</view>
+  </view>
+
+  <view class="ios-segmented" style="margin-top:36rpx">
     <view class="seg active">全部</view>
     <view class="seg">请假中</view>
     <view class="seg">待确认</view>
   </view>
 
-  <view class="ios-group">
-    <view class="ios-group-title">当前请假</view>
-    <view class="ios-card">
-      <view class="ios-row" hover-class="ios-row-hover">
-        <text>刘欣怡</text>
-        <text class="value">返校未定</text>
-        <text class="chevron">›</text>
-      </view>
-      <view class="ios-row" hover-class="ios-row-hover">
-        <text>石凤雅</text>
-        <text class="value" style="color:var(--ios-green)">已回来</text>
-        <text class="chevron">›</text>
-      </view>
+  <view class="ios-card ios-list">
+    <view class="ios-row" hover-class="ios-row-hover">
+      <view class="ios-dot" style="background:var(--ios-blue)"></view>
+      <text>对话</text>
+      <text class="value">—</text>
+      <text class="chevron">›</text>
+    </view>
+    <view class="ios-row" hover-class="ios-row-hover">
+      <view class="ios-dot" style="background:var(--ios-orange)"></view>
+      <text>Space 构建</text>
+      <text class="value">—</text>
+      <text class="chevron">›</text>
+    </view>
+    <view class="ios-row" hover-class="ios-row-hover">
+      <view class="ios-dot" style="background:var(--ios-cyan)"></view>
+      <text>后台自动</text>
+      <text class="value">—</text>
+      <text class="chevron">›</text>
+    </view>
+    <view class="ios-row" hover-class="ios-row-hover">
+      <view class="ios-dot" style="background:var(--ios-gray)"></view>
+      <text>其他</text>
+      <text class="value">—</text>
+      <text class="chevron">›</text>
     </view>
   </view>
 
-  <view class="ios-group">
-    <view class="ios-card">
-      <view class="ios-row">
-        <text>本月累计</text>
-        <text class="value">17 次 · 38 天</text>
-      </view>
-    </view>
-  </view>
-
-  <button class="ios-btn" style="margin-top:56rpx">登记请假</button>
+  <button class="ios-btn" style="margin-top:56rpx">刷新</button>
 </view>
